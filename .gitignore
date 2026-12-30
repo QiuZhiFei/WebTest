@@ -9,6 +9,4 @@
 /.clang-format
 /.clang-tidy
 **/.test
-/.appanalyzer/build-profile.local.json5
-/.ohos/
-**/build-profile.local.json5
+/.appanalyzer
